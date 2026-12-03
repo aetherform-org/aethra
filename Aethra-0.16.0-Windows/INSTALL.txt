@@ -1,0 +1,51 @@
+ÆTHRA 0.16.0 — Slice & Granular Sampler by Ætherform
+https://aetherform.org/aethra/
+
+====================================================================
+ENGLISH — INSTALLATION (Windows 64-bit)
+====================================================================
+
+1. VST3 PLUGIN (for FL Studio, Ableton Live, Reaper, Cubase, etc.)
+   - Copy the entire "Aethra.vst3" folder into:
+     C:\Program Files\Common Files\VST3
+   - Open your DAW and rescan plugins.
+     In FL Studio: Options -> Manage plugins -> Find installed plugins,
+     then add ÆTHRA as an instrument in the Channel Rack.
+
+2. STANDALONE APP
+   - Double-click "Aethra.exe" to play ÆTHRA without a DAW.
+
+3. QUICK START
+   - Drag and drop any audio file (WAV, AIFF, FLAC, MP3, Ogg, or
+     supported video files) onto the waveform (up to 30 seconds).
+   - Play the 8 slice zones via MIDI notes C5 to G5, or click the
+     8 outer diamonds around the central Faglia octahedron.
+   - Switch between Sampler and Grains anytime without losing your cuts.
+
+License: Freeware — free for personal and commercial music production.
+Do not redistribute or resell without permission.
+Support: support@aetherform.org
+
+====================================================================
+ITALIANO — INSTALLAZIONE (Windows 64-bit)
+====================================================================
+
+1. PLUGIN VST3 (FL Studio, Ableton Live, Reaper, Cubase, ecc.)
+   - Copia l'intera cartella "Aethra.vst3" in:
+     C:\Program Files\Common Files\VST3
+   - Apri la tua DAW e avvia la scansione dei plugin.
+     In FL Studio: Options -> Manage plugins -> Find installed plugins,
+     poi aggiungi ÆTHRA come strumento nel Channel Rack.
+
+2. VERSIONE STANDALONE
+   - Fai doppio clic su "Aethra.exe" per usare ÆTHRA senza DAW.
+
+3. AVVIO RAPIDO
+   - Trascina un file audio (WAV, AIFF, FLAC, MP3, Ogg o video
+     supportati) sulla forma d'onda (fino a 30 secondi).
+   - Suona le 8 zone via MIDI da C5 a G5 oppure clicca gli 8 rombi
+     attorno all'ottaedro centrale Faglia.
+   - Passa liberamente da Sampler a Grains mantenendo tagli e marcatori.
+
+Licenza: Gratuito per produzioni personali e commerciali.
+Supporto: support@aetherform.org
